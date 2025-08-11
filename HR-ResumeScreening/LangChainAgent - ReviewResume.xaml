@@ -1,0 +1,135 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="LangChainAgent___ReviewResume" this:LangChainAgent___ReviewResume.in_PythonFolderVersion="C:\Users\admin\AppData\Local\Programs\Python\Python313" this:LangChainAgent___ReviewResume.in_PythonDLLPath="C:\Users\admin\AppData\Local\Programs\Python\Python313\python313.dll" this:LangChainAgent___ReviewResume.in_PythonScriptPath="C:\Users\admin\Documents\UiPath\HR-ResumeScreening\Python\evaluate_resume.py" this:LangChainAgent___ReviewResume.in_JobDescription="Business Analyst with 3 years of experience" this:LangChainAgent___ReviewResume.in_ResumeText="1 | P a g e&#xA;Test Analyst&#xA;ABC&#xA; ABC India Pvt ltd Bangalore, Karnataka - INDIA&#xA; (Payroll: ABC technology pvt ltd) E-mail : ABC@gmail.com&#xA; Mobile : +91-123456789&#xA; &#xA;OBJECTIVE&#xA;To obtain a challenging position which utilizes my experience and abilities.&#xA;EMPLOYEMENT SUMMARY&#xA;1. Company: ABC Services India Pvt Ltd Jun 2015– Till Date&#xA; Designation: Test Analyst.&#xA;2. Company: ABC Bangalore July 2014 to june2015&#xA;Designation: Test analyst&#xA;PROFESSIONAL SUMMARY&#xA;• A skilled software professional with 2.1 year experience in Testing Web based applications using &#xA;Manual Testing and Automation Testing using Selenium Ide and Selenium webdriver for &#xA;telecom industry.&#xA;• Worked as Test Specialist in ABC for AT&amp;T application development.&#xA;• Core expertise in Software testing which includes&#xA;Backend Testing, Security Testing , Performance Testing&#xA;Database Testing, Automation Testing&#xA;• Good knowledge and experience in HP Quality center&#xA;• Good knowledge and experience in CA Agile&#xA;• Hands on experience in Agile Methodology with Scrum Framework.&#xA;• Well versed in Software Development Life Cycle [SDLC] and Software Testing Life Cycle [STLC] &#xA;including various testing phases like Functional, Integration, System, Sanity and Regression Testing&#xA;• Extensive expertise in designing and documenting the test strategies and test plans.&#xA;• Extensive experience in Writing and executing selenium Test Cases, Test Scenario, Test Planning, &#xA;Test Reporting, and creating use cases to ensure highest possible code quality.&#xA;• Highly skilled in test environment management, planning walkthroughs and reviews, defect &#xA;reporting and tracking.&#xA;• Result oriented, self-driven, highly motivated, smart and hungry to learn new technologies, &#xA;methodologies, strategies and processes.&#xA;• Preparing automation framework and script coding.&#xA;• Developed automated test suites and engines&#xA;• Preparing automation framework and script coding.&#xA;• Developed automated test suites and engines&#xA;EDUCATIONAL SUMMARY&#xA;Bachelor of engineering in Mechanical, ABC, 2014&#xA;PUC-Science,ABC Pu college XYZ, 2010&#xA;TECHNICAL SKILLS&#xA;• Web Technologies: XML.&#xA;• B2B Integration : Web Methods.&#xA;• Languages : Basics of JAVA and C&#xA;• Database : SQL. My sql&#xA;• Other Tools : Req Pro, Putty, MS Office,RCQ, RQM, Prism Vidur, Run Rate, CTD.&#xA;• Defect Management : Rational Clear Quest, HP Quality Center.&#xA;2 | P a g e&#xA;• Automation : Selenium IDE, Selenium webdriver, TestNg&#xA;• Operating System : Windows XP/2002, Windows 7&#xA;• Defect tracking too : HP Quality center&#xA;• Microsoft office&#xA;PROJECT SUMMARY&#xA;ABC India pvt ltd&#xA;Project #1– Title: AT&amp;T Network Based IP VPN Remote Access (ANIRA):&#xA;Role : Tester&#xA;Duration : 2015 Dec – Till date&#xA;Team Size : 8-10&#xA;Description:&#xA;The scope of this project includes building to the target Sales FMO contracting tools with handoff to the &#xA;FMO ordering tools and ordering platform and to the FMO target billing platform Universal Biller. This &#xA;project will allow “new start” ANIRA contracts to contract and order on the FMO sales architecture. &#xA;This project will support “new” customer contracts and lifecycle for these new accounts.&#xA;Skills: Selenium webdriver, Quality center, Rally, Excel.&#xA;Project #2– Title: Business 2 Business Integration Gateway (B2BI Gateway)&#xA;Role : Tester&#xA;Duration : 2015 July – 2014 Dec&#xA;Team Size : 6&#xA;Description:&#xA;Business to business Integration (B2Bi) gateway is a service interface that facilitates bonding between &#xA;customer's systems and AT&amp;T's systems. The communication between interfaces is done either &#xA;through direct bonding or express Bonding SM.B2Bi acts as a gateway between systems for Inventory, &#xA;Maintenance, Ordering and Order status functions. When Client initiates a transaction and sends it to &#xA;AT&amp;T via HTTPS, B2Bi construct the request in XML text format and does security test on it before &#xA;AT&amp;T's backend process the request. B2Bi uses SOAP compliant XML interfacing for incoming and &#xA;outgoing messages. It has infrastructure to support asynchronous message delivery to customer via &#xA;HTTPS, FTP and SMTP transport protocols. The XML gateway application is implemented using Web &#xA;Methods Integration Server and Trading Network&#xA;ABC Tech Bangalore&#xA;From July 2014 to June 2015&#xA;1 Year&#xA;Project #3– Title: Business Direct Map (BD-Map): &#xA;Role : Tester&#xA;Duration : 2014 July – 2014 Dec&#xA;Team Size : 6&#xA;Description:&#xA;BDMap is a graphical, web based, multi-function, multi-service network management tool that provides &#xA;internal users (AT&amp;T personnel) and external users (Customers) with the capability to view customer &#xA;network (inventory of AT&amp;T provided services) and proactively receive status regarding the status of &#xA;that network. Users can receive alarm status, ticket status, and ordering status for all the services that &#xA;the customer subscribed to and which BD-Map supports.&#xA;3 | P a g e&#xA;Project #4– Title: Sales Express&#xA;Role : Tester&#xA;Duration : 2014 dec – 2015 june&#xA;Team Size : 6&#xA;Description:&#xA;The scope of this project includes building to the target Sales contracting tools with handoff to the &#xA;Sales express ordering tools and ordering platform and to the Sales express target billing platform &#xA;Universal Biller. This project will allow new SalesExpress contracts to contract and order on the &#xA;sales architecture. This project will support “new” customer contracts and lifecycle for these new &#xA;accounts.&#xA;STRENGTHS&#xA;• Good understanding ability to quickly adapt to new Technologies and Tools.&#xA;• Strong Analytical, Communication and Interpersonal skills matched with the ability to manage &#xA;Stress, Time and People effectively.&#xA;• Ability to manage work under pressure and with tight timelines.&#xA;PERSONNEL INFORMATION&#xA;• Name : ABC&#xA;• Sex &amp; DOB : Male &amp; 14th April 1993&#xA;• Alternate E-mail ID : ABC@gmail.com&#xA;• Permanent Address : ABC&#xA;DECLARATION&#xA;I assert you that the information furnished above are all true to my knowledge.&#xA;(ABC)" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/python" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_PythonFolderVersion" Type="InArgument(x:String)" />
+    <x:Property Name="in_PythonDLLPath" Type="InArgument(x:String)" />
+    <x:Property Name="in_PythonScriptPath" Type="InArgument(x:String)" />
+    <x:Property Name="in_JobDescription" Type="InArgument(x:String)" />
+    <x:Property Name="in_ResumeText" Type="InArgument(x:String)" />
+    <x:Property Name="in_APIKey" Type="InArgument(x:String)" />
+    <x:Property Name="out_Result" Type="OutArgument(x:Object)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap:VirtualizedContainerService.HintSize>873.3333333333334,736</sap:VirtualizedContainerService.HintSize>
+  <sap2010:WorkflowViewState.IdRef>LangChainAgent___ReviewResume_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Python</x:String>
+      <x:String>UiPath.Python.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Python</AssemblyReference>
+      <AssemblyReference>UiPath.Python.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.IntelligentOCR.StudioWeb.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="LangChainAgent___ReviewResume" sap:VirtualizedContainerService.HintSize="1275,867.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <p:PythonScope OperationTimeout="{x:Null}" DisplayName="Python Scope" sap:VirtualizedContainerService.HintSize="502,567" sap2010:WorkflowViewState.IdRef="PythonScope_1" LibraryPath="[in_PythonDLLPath]" Path="[in_PythonFolderVersion]" TargetPlatform="x64" WorkingFolder="C:\Users\admin\AppData\Local\Programs\Python\Python313">
+      <p:PythonScope.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="PythonEngineSessionProperty" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,507" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="p:PythonObject" Name="LoadedScript" />
+              <Variable x:TypeArguments="p:PythonObject" Name="PythonObjectResult" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <p:LoadScript Code="{x:Null}" DisplayName="Load Python Script" sap:VirtualizedContainerService.HintSize="434,92" sap2010:WorkflowViewState.IdRef="LoadScript_1" Result="[LoadedScript]" ScriptFile="[in_PythonScriptPath]" />
+            <p:InvokeMethod DisplayName="Invoke Python Method" sap:VirtualizedContainerService.HintSize="434,123" sap2010:WorkflowViewState.IdRef="InvokeMethod_2" Instance="[LoadedScript]" Name="evaluate" Parameters="[{in_ResumeText,in_JobDescription,in_APIKey}]" Result="[PythonObjectResult]" />
+            <p:GetObject x:TypeArguments="x:String" DisplayName="Get Python Object" sap:VirtualizedContainerService.HintSize="434,123" sap2010:WorkflowViewState.IdRef="GetObject`1_3" PythonObject="[PythonObjectResult]" Result="[out_Result]" />
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="434,109" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[out_Result.ToString]" />
+          </Sequence>
+        </ActivityAction>
+      </p:PythonScope.Body>
+    </p:PythonScope>
+  </Sequence>
+</Activity>

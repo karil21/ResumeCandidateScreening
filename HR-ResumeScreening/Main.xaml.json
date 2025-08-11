@@ -1,0 +1,33 @@
+{
+  "DisplayName": "Main",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "in_ResumeFilePaths",
+      "DisplayName": "in_ResumeFilePaths",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "C:\\Users\\admin\\Documents\\UiPath\\HR-ResumeScreening\\Files",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_APIKey",
+      "DisplayName": "in_APIKey",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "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",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}
